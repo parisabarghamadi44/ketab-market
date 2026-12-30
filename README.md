@@ -5,9 +5,17 @@
 
 ### صفحه اصلی
 ![Home Page](docs/screenshots/home1.png)
+
+![Home Page](docs/screenshots/home5.png)
+
+![Home Page](docs/screenshots/home6.png)
+
 ![Home Page](docs/screenshots/home2.png)
+
 ![Home Page](docs/screenshots/home3.png)
+
 ![Home Page](docs/screenshots/home4.png)
+
 ![Home Page](docs/screenshots/footer.png)
 
 ### فروشگاه کتاب‌ها
