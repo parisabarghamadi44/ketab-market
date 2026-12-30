@@ -27,6 +27,36 @@
 - تماس با ما 
 - درباره ما 
 
+
+## 📸 Screenshots
+
+### صفحه اصلی
+![Home Page](docs/screenshots/home.png)
+![Home Page](docs/screenshots/home1.png)
+![Home Page](docs/screenshots/home2.png)
+![Home Page](docs/screenshots/home3.png)
+![Home Page](docs/screenshots/home4.png)
+![Home Page](docs/screenshots/footer.png)
+
+### فروشگاه کتاب‌ها
+![Books Page](docs/screenshots/books.png)
+
+### صفحه جزییات کتاب
+![Books Page](docs/screenshots/book-details.png)
+
+### داشبورد مدیریت
+![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+
+### سبد خرید
+![Shopping Cart](docs/screenshots/cart.png)
+
+### صفحه ورود
+![Login Page](docs/screenshots/login.png)
+
+### صفحه ثبت نام
+![Login Page](docs/screenshots/register.png)
+
+
 ## ⚙️ نحوه نصب و اجرای پروژه
 
 ۱. نرم‌افزار XAMPP را نصب کنید.
