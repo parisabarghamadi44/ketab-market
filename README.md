@@ -31,7 +31,6 @@
 ## 📸 Screenshots
 
 ### صفحه اصلی
-![Home Page](docs/screenshots/home.png)
 ![Home Page](docs/screenshots/home1.png)
 ![Home Page](docs/screenshots/home2.png)
 ![Home Page](docs/screenshots/home3.png)
