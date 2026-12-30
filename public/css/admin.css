@@ -1,0 +1,636 @@
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('../fonts/vazirmatn/Vazirmatn-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('../fonts/vazirmatn/Vazirmatn-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('../fonts/vazirmatn/Vazirmatn-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('../fonts/vazirmatn/Vazirmatn-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Vazirmatn';
+    src: url('../fonts/vazirmatn/Vazirmatn%5Bwght%5D.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif;
+    background: #f5f7f6;
+    color: #263b30;
+}
+
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.admin-sidebar {
+    width: 260px;
+    background: #173f32;
+    color: white;
+    padding: 25px 15px;
+    flex-shrink: 0;
+}
+
+.admin-logo {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px 0 35px;
+}
+
+.sidebar-title {
+    color: #a9c8b7;
+    font-size: 16px;
+    margin-bottom: 15px;
+    padding-right: 12px;
+}
+
+.sidebar-link {
+    display: block;
+    padding: 14px;
+    margin-bottom: 7px;
+    color: white;
+    text-decoration: none;
+    border-radius: 9px;
+    font-size: 14px;
+    transition: .2s;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+    background: #287452;
+}
+
+.sidebar-logout {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    border: 1px solid #6d927d;
+    border-radius: 9px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.admin-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-topbar {
+    height: 75px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    border-bottom: 1px solid #e8eee9;
+}
+
+.admin-topbar h3 {
+    font-size: 17px;
+}
+
+.admin-user {
+    background: #edf7f0;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+.admin-content {
+    padding: 30px;
+}
+
+.welcome-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border-right: 4px solid #198754;
+}
+
+.welcome-box p {
+    color: #777;
+    font-size: 14px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.03);
+}
+
+.stat-card span {
+    font-size: 28px;
+}
+
+.stat-card h3 {
+    font-size: 14px;
+    color: #777;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 27px;
+    color: #198754;
+}
+
+/*  مدیریت کاربران*/
+
+.users-page {
+    width: 100%;
+}
+
+.users-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.users-header h2 {
+    font-size: 21px;
+    margin: 0 0 10px;
+}
+
+.users-header p {
+    font-size: 13px;
+}
+
+.users-count {
+    background: #eaf5ee;
+    color: #198754;
+    padding: 12px 18px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.users-filter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.users-filter input,
+.users-filter select {
+    height: 43px;
+    padding: 0 12px;
+    border: 1px solid #dce7df;
+    border-radius: 6px;
+    outline: none;
+    min-width: 180px;
+}
+
+.users-filter input:focus,
+.users-filter select:focus {
+    border-color: #198754;
+}
+
+.users-filter button {
+    width: 120px;
+    height: 40px;
+    border: none;
+    border-radius: 6px;
+    background: #198754;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.users-filter button:hover{
+   background: #146c43;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(25, 135, 84, 0.25);
+}
+
+.users-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.users-table th {
+    background: #f5f8f6;
+    padding: 17px 12px;
+    color: #52665a;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.users-table td {
+    padding: 17px 12px;
+    border-bottom: 1px solid #edf0ed;
+    font-size: 13px;
+    text-align: center;
+}
+
+.users-table tr:hover td {
+    background: #fbfdfb;
+}
+
+.role-badge {
+    display: inline-block;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.admin-badge {
+    background: #e8f0ff;
+    color: #3266bb;
+}
+
+.user-badge {
+    background: #eaf5ee;color: #198754;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.role-select {
+    height: 34px;
+    padding: 0 7px;
+    border: 1px solid #dce7df;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-user-btn {
+    background: #fff0f0;
+    color: #dc3545;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-user-btn:hover {
+   background: #d21515;
+    box-shadow: 0 5px 12px rgba(190, 24, 24, 0.25);
+    transform: translateY(-2px);
+}
+
+.current-user {
+    color: #888;
+    font-size: 12px;
+}
+
+.empty-users {
+    padding: 35px !important;
+    color: #888;
+}
+
+.admin-alert {
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.admin-alert.success {
+    background: #eaf7ee;
+    color: #198754;
+}
+
+.admin-alert.error {
+    background: #fff0f0;
+    color: #dc3545;
+}
+
+.admin-pagination {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+}
+
+.clear-filter-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #64748b;
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.clear-filter-btn:hover {
+    background: #475569;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(76, 80, 78, 0.25);
+}
+
+/* پاپ آپ حذف کاربر */
+
+.delete-popup {
+    position: fixed;
+    top: 55px;
+    right: 262px;
+    width: 295px;
+    padding: 18px;
+    background: #fff0f0;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    z-index: 99999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+}
+
+.delete-popup.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.delete-popup p {
+    color: #c7354b;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 0 20px;
+}
+
+.delete-popup-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.delete-popup-actions button {
+    border: none;
+    padding: 9px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.popup-confirm {
+    background: #dc3545;
+    color: white;
+}
+
+.popup-confirm:hover {
+   background: #d21515;
+    box-shadow: 0 5px 12px rgba(190, 24, 24, 0.25);
+    transform: translateY(-2px);
+}
+
+.popup-cancel {
+    background: white;
+    color: #dc3545;
+}
+
+.popup-cancel:hover {
+    background: white;
+    box-shadow: 0 5px 12px rgba(190, 24, 24, 0.25);
+    transform: translateY(-2px);
+}
+
+.delete-user-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 15px;
+    cursor: pointer;
+
+}
+
+/* پیام موفقیت */
+
+.success-toast {
+    position: fixed;
+    top: 55px;
+    right: 262px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 22px;
+    background: #198754;
+    color: #ffffff;
+    border-radius: 12px;
+    font-size: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    z-index: 99999;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s ease,
+                transform 0.5s ease;
+}
+
+/* محو شدن پیام */
+
+.success-toast.hide {
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+}
+/*  داشبورد مدیریت کتاب مارکت*/
+
+.admin-dashboard {
+    width: 100%;
+    padding: 35px 20px 50px;
+    background: #f7faf7;
+    min-height: 500px;
+}
+
+/* عنوان داشبورد */
+
+.dashboard-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.dashboard-heading h2 {
+    color: #203c30;
+    font-size: 27px;
+    font-weight: 800;
+    margin: 0 0 12px;
+}
+
+.dashboard-heading p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* چیدمان کارت‌ها */
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* کارت‌ها */
+
+.dashboard-stat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 290px;
+    padding: 30px 20px;
+    background: #ffffff;
+    border: 1px solid #e8eee9;
+    border-radius: 17px;
+    text-decoration: none;
+    text-align: center;
+    color: #263d32;
+    transition: all 0.3s ease;
+}
+
+/* هاور کارت */
+
+.dashboard-stat-card:hover {
+    border-color: #198754;
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(25, 135, 84, 0.08);
+}
+
+/* آیکون */
+
+.dashboard-stat-card .stat-icon {
+    width: 82px;
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf7ef;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    color: #198754;
+    font-size: 34px;
+    transition: all 0.3s ease;
+}
+
+.dashboard-stat-card:hover .stat-icon {
+    background: #198754;
+    color: #ffffff;
+}
+
+/* عنوان کارت */
+
+.dashboard-stat-card h3 {
+    font-size: 19px;
+    font-weight: 800;
+    margin: 0 0 12px;
+    color: #263d32;
+}
+
+/* عدد */
+
+.dashboard-stat-card .stat-number {
+    font-size: 30px;
+    font-weight: 900;
+    color: #198754;
+    margin-bottom: 10px;
+}
+
+/* توضیحات */
+
+.dashboard-stat-card p {
+    font-size: 13px;
+    line-height: 2;
+    color: #929a95;
+    margin: 0 0 18px;
+}
+
+/* لینک پایین کارت */
+
+.dashboard-stat-card .stat-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #198754;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body, body * {
+    font-family: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif;
+}

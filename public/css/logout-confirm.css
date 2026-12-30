@@ -1,0 +1,385 @@
+/* مودال تأیید خروج از حساب */
+
+html.logout-modal-open,
+html.logout-modal-open body {
+    overflow: hidden;
+}
+
+.logout-modal {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 24px;
+    border: 0;
+    background: transparent;
+    color: #1f2f27;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.logout-modal[open] {
+    display: flex;
+}
+
+.logout-modal::backdrop {
+    background: rgba(10, 25, 19, 0.64);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    animation: logoutBackdropIn 0.25s ease both;
+}
+
+.logout-modal__card {
+    position: relative;
+    isolation: isolate;
+    width: min(100%, 430px);
+    margin: auto;
+    padding: 38px 32px 28px;
+    overflow: hidden;
+    text-align: center;
+    background:
+        radial-gradient(circle at 50% -20%, rgba(25, 135, 84, 0.13), transparent 55%),
+        #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 28px;
+    box-shadow:
+        0 32px 70px -24px rgba(4, 20, 13, 0.55),
+        0 18px 36px -18px rgba(4, 20, 13, 0.35);
+    animation: logoutCardIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.logout-modal__card::before,
+.logout-modal__card::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.logout-modal__card::before {
+    top: -80px;
+    right: -60px;
+    background: radial-gradient(circle, rgba(25, 135, 84, 0.14), rgba(25, 135, 84, 0) 70%);
+}
+
+.logout-modal__card::after {
+    bottom: -90px;
+    left: -60px;
+    background: radial-gradient(circle, rgba(220, 53, 69, 0.1), rgba(220, 53, 69, 0) 70%);
+}
+
+.logout-modal__close {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    z-index: 2;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e4ede7;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.72);
+    color: #6b7d73;
+    cursor: pointer;
+    transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.logout-modal__close:hover {
+    color: #c92a3d;
+    background: #fff0ef;
+    border-color: #f5cbc7;
+    transform: rotate(90deg);
+}
+
+.logout-modal__close svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.logout-modal__icon {
+    width: 82px;
+    height: 82px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d23c4a;
+    background: linear-gradient(145deg, #fff7f6 0%, #ffe9e6 100%);
+    border: 1px solid #ffd9d4;
+    border-radius: 26px;
+    box-shadow:
+        0 0 0 8px rgba(220, 53, 69, 0.055),
+        0 16px 30px -14px rgba(201, 42, 61, 0.38);
+    transform: rotate(-4deg);
+}
+
+.logout-modal__icon svg {
+    width: 36px;
+    height: 36px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transform: rotate(4deg);
+}
+
+.logout-modal__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 10px;
+    padding: 5px 13px;
+    border-radius: 999px;
+    background: #edf7f1;
+    color: #146c43;
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.7;
+}
+
+.logout-modal__eyebrow::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #198754;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.14);
+}
+
+.logout-modal__title {
+    margin: 0 0 10px;
+    color: #173f32;
+    font-size: clamp(21px, 4vw, 25px);
+    font-weight: 800;
+    line-height: 1.6;
+}
+
+.logout-modal__text {
+    max-width: 35ch;
+    margin: 0 auto 26px;
+    color: #65766d;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.logout-modal__actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+.logout-modal__btn {
+    min-height: 52px;
+    padding: 0 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid transparent;
+    border-radius: 15px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.logout-modal__btn svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.logout-modal__btn:focus-visible,
+.logout-modal__close:focus-visible {
+    outline: 3px solid rgba(25, 135, 84, 0.38);
+    outline-offset: 3px;
+}
+
+.logout-modal__btn--confirm {
+    color: #ffffff;
+    background: linear-gradient(135deg, #e04850 0%, #c92a3d 100%);
+    box-shadow:
+        0 12px 24px -10px rgba(201, 42, 61, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.logout-modal__btn--confirm:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow:
+        0 16px 28px -10px rgba(201, 42, 61, 0.72),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.logout-modal__btn--confirm:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.logout-modal__btn--confirm:focus-visible {
+    outline-color: rgba(201, 42, 61, 0.4);
+}
+
+.logout-modal__btn--cancel {
+    color: #34443a;
+    background: #f3f7f4;
+    border-color: #dfe9e2;
+}
+
+.logout-modal__btn--cancel:hover {
+    color: #146c43;
+    background: #e8f2ec;
+    border-color: #bcd8c7;
+}
+
+.logout-modal__btn--cancel:active {
+    transform: translateY(1px);
+}
+
+.logout-modal__btn:disabled {
+    cursor: wait;
+    opacity: 0.88;
+    transform: none;
+}
+
+.logout-modal__spinner {
+    display: none;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    border-top-color: #ffffff;
+    border-radius: 50%;
+}
+
+.logout-modal__btn.is-loading .logout-modal__spinner {
+    display: inline-block;
+    animation: logoutSpin 0.7s linear infinite;
+}
+
+.logout-modal__btn.is-loading .logout-modal__btn-icon {
+    display: none;
+}
+
+.logout-modal__note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 18px 0 0;
+    color: #8b9a92;
+    font-size: 11.5px;
+    line-height: 1.8;
+}
+
+.logout-modal__note svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+@keyframes logoutBackdropIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes logoutCardIn {
+    from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes logoutSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 480px) {
+    .logout-modal {
+        padding: 16px;
+    }
+
+    .logout-modal__card {
+        padding: 32px 20px 24px;
+        border-radius: 24px;
+    }
+
+    .logout-modal__icon {
+        width: 72px;
+        height: 72px;
+        margin-bottom: 14px;
+        border-radius: 22px;
+    }
+
+    .logout-modal__icon svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .logout-modal__text {
+        margin-bottom: 22px;
+        font-size: 13.5px;
+    }
+
+    .logout-modal__actions {
+        gap: 8px;
+    }
+
+    .logout-modal__btn {
+        min-height: 50px;
+        padding: 0 10px;
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .logout-modal::backdrop,
+    .logout-modal__card,
+    .logout-modal__btn.is-loading .logout-modal__spinner {
+        animation: none;
+    }
+
+    .logout-modal__close,
+    .logout-modal__btn {
+        transition: none;
+    }
+}

@@ -1,0 +1,2352 @@
+/* =========================================================
+   کتاب‌مارکت | اصلاحات نهایی UI/UX
+   این فایل آخرین استایل لودشده در سایت و پنل مدیریت است.
+   ========================================================= */
+
+/* ---------- پیام‌های خطای فیلدها: متن قرمز ساده زیر فیلد ---------- */
+.form-group .field-error,
+.form-group .field-error1,
+.form-group small.field-error,
+.field-error,
+.field-error1,
+.login-error {
+    display: block;
+    margin-top: 7px;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    color: #dc2626;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.8;
+    text-align: right;
+    box-shadow: none;
+}
+
+input.is-invalid,
+select.is-invalid,
+textarea.is-invalid,
+.form-control.is-invalid,
+.admin-form-group .is-invalid,
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+    background-color: #fff6f6 !important;
+    border: 1.5px solid #e11d48 !important;
+    box-shadow: none !important;
+}
+
+input.is-invalid:focus,
+select.is-invalid:focus,
+textarea.is-invalid:focus,
+.form-control.is-invalid:focus,
+.admin-form-group .is-invalid:focus,
+input[aria-invalid="true"]:focus,
+select[aria-invalid="true"]:focus,
+textarea[aria-invalid="true"]:focus {
+    background-color: #fff6f6 !important;
+    border: 1.5px solid #e11d48 !important;
+    box-shadow: none !important;
+    outline: none;
+}
+
+/* پیام خطای فیلدها در پنل مدیریت هم قرمز و ساده */
+.admin-field-error {
+    display: block;
+    margin-top: 7px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #dc2626;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.8;
+    text-align: right;
+    box-shadow: none;
+}
+
+/* ---------- ستاره فیلدهای الزامی ---------- */
+.required-star {
+    color: #dc2626;
+    font-weight: 900;
+    margin-right: 2px;
+}
+
+/* ---------- فاصله متن زیر دکمه‌های ورود / ثبت‌نام ---------- */
+.auth-switch-text {
+    margin-top: 10px !important;
+    padding-top: 0;
+    border-top: none;
+    text-align: right;
+}
+
+.forgot-password-link {
+    margin-top: 22px;
+    text-align: right;
+}
+
+/* ---------- دکمه‌های هم‌اندازه صفحه فراموشی رمز ---------- */
+.btn-back4 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    align-items: stretch;
+    margin-top: 16px;
+}
+
+.btn-back4 button,
+.btn-back4 a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 46px;
+    margin: 0 !important;
+    padding: 0 14px !important;
+    font-size: 13.5px !important;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* ---------- اسلایدر صفحه اصلی: عرض و ارتفاع استاندارد ---------- */
+.main-slider {
+    width: min(1400px, calc(100% - 32px));
+    height: clamp(280px, 26vw, 360px) !important;
+    min-height: 280px;
+    max-height: 360px !important;
+    margin: 20px auto 0;
+    overflow: hidden;
+    border-radius: 24px;
+}
+
+.main-slider .slide {
+    background-size: 100% 100% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    transform: none !important;
+}
+
+.main-slider .slide-content {
+    top: 0 !important;
+    bottom: 0;
+    width: 52% !important;
+    max-width: 640px !important;
+    height: 100%;
+    padding: 18px 34px;
+    transform: none !important;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 8px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.main-slider .slide-one .slide-content,
+.main-slider .slide-three .slide-content {
+    right: 11% !important;
+    left: auto !important;
+    width: 37% !important;
+    max-width: 560px !important;
+    padding: 18px 22px;
+}
+
+.main-slider .slide-two .slide-content {
+    left: 16% !important;
+    right: auto !important;
+    width: 36% !important;
+    max-width: 560px !important;
+    padding: 18px 22px;
+}
+
+.main-slider .slide-content h2 {
+    font-size: clamp(20px, 2.1vw, 31px);
+    line-height: 1.5;
+    margin: 0;
+}
+
+.main-slider .slide-content p {
+    font-size: clamp(12.5px, 1.05vw, 15px);
+    line-height: 1.9;
+    margin: 0;
+}
+
+.main-slider .slide-label {
+    font-size: clamp(11px, 0.9vw, 13px);
+}
+
+.main-slider .slide-btn {
+    margin-top: 4px;
+    padding: 10px 24px !important;
+    font-size: clamp(12px, 1vw, 14px) !important;
+}
+
+/* ---------- نوار مزیت‌های فروشگاه زیر اسلایدر ---------- */
+.trust-strip {
+    margin-top: 40px;
+    margin-bottom: 0;
+}
+
+.trust-strip-inner {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+    padding: 18px 10px;
+    border: 1px solid #e2ebe5;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #ffffff 0%, #f6fbf8 100%);
+    box-shadow: 0 18px 38px -26px rgba(13, 60, 38, 0.35), 0 2px 6px rgba(16, 40, 28, 0.04);
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 10px 14px;
+    position: relative;
+    transition: transform 0.25s ease;
+}
+
+.trust-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 1px;
+    height: 44px;
+    background: #e4eee8;
+    transform: translateY(-50%);
+}
+
+.trust-item:hover {
+    transform: translateY(-2px);
+}
+
+.trust-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    background: #e8f7ef;
+    color: #198754;
+    font-size: 18px;
+    box-shadow: inset 0 0 0 1px rgba(25, 135, 84, 0.12);
+    transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.trust-item:hover .trust-icon {
+    background: linear-gradient(135deg, #22a06b, #147a4c);
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+.trust-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.trust-text strong {
+    color: var(--ink, #143223);
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.8;
+    white-space: nowrap;
+}
+
+.trust-text small {
+    color: var(--muted, #61766a);
+    font-size: 11.5px;
+    line-height: 1.9;
+}
+
+/* ---------- عنوان بخش دسته‌بندی‌ها در صفحه اصلی ---------- */
+.categories-section-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: right;
+    margin-bottom: 28px;
+}
+
+.categories-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    color: var(--brand-700, #147a4c);
+    font-size: 13.5px;
+    font-weight: 800;
+    line-height: 1.8;
+}
+
+.categories-eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 3px;
+    border-radius: 99px;
+    background: linear-gradient(90deg, #22a06b, #0f5132);
+}
+
+.categories-section-header h2 {
+    position: relative;
+    display: block;
+    margin: 0;
+    color: var(--ink, #143223);
+    font-size: clamp(20px, 2.3vw, 30px);
+    font-weight: 900;
+    line-height: 1.6;
+    letter-spacing: -0.2px;
+}
+
+.categories-description {
+    margin: 8px 0 0;
+    color: var(--muted, #61766a);
+    font-size: clamp(13px, 1.1vw, 15.5px);
+    line-height: 2;
+}
+
+/* ---------- برچسب وضعیت کتاب و استان ---------- */
+.book-card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 6px 0 8px;
+}
+
+.condition-badge,
+.province-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 99px;
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.7;
+    white-space: nowrap;
+}
+
+.condition-badge i,
+.province-badge i {
+    font-size: 10.5px;
+}
+
+.condition-badge.condition-new {
+    background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+    color: #15803d;
+    border: 1px solid #86efac;
+}
+
+.condition-badge.condition-very_good {
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+    color: #1d4ed8;
+    border: 1px solid #93c5fd;
+}
+
+.condition-badge.condition-good {
+    background: linear-gradient(135deg, #fef3c7, #fde68a);
+    color: #92400e;
+    border: 1px solid #fcd34d;
+}
+
+.condition-badge.condition-acceptable {
+    background: linear-gradient(135deg, #ffedd5, #fed7aa);
+    color: #c2410c;
+    border: 1px solid #fdba74;
+}
+
+.condition-badge.condition-unknown {
+    background: #eef4f0;
+    color: #5d7266;
+    border: 1px solid #d9e6df;
+}
+
+.province-badge {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #dbe4ee;
+}
+
+.book-condition-row,
+.book-province-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* ---------- صفحه کتاب‌های فروشگاه: دو ردیف فیلتر ---------- */
+form.book-filter-form:not(.category-filter-form) .filter-top-row {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+}
+
+form.book-filter-form:not(.category-filter-form) .filter-bottom-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 150px 150px;
+}
+
+form.book-filter-form:not(.category-filter-form) .filter-submit,
+form.book-filter-form:not(.category-filter-form) .filter-reset {
+    white-space: nowrap;
+}
+
+/* ---------- دکمه‌های فیلتر هم‌اندازه ---------- */
+.category-filter-form .filter-bottom-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 320px;
+}
+
+.category-filter-actions {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+}
+
+.category-filter-actions .filter-submit,
+.category-filter-actions .filter-reset {
+    width: 100%;
+    margin: 0;
+    padding: 0 12px;
+    white-space: nowrap;
+    font-size: 13.5px;
+}
+
+.book-filter-form .filter-submit,
+.book-filter-form .filter-reset {
+    height: 46px;
+    min-height: 46px;
+    font-size: 14px;
+}
+
+/* ---------- دکمه‌های کراپ تصویر هم‌اندازه ---------- */
+.crop-buttons1 {
+    display: flex !important;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.crop-buttons1 button {
+    flex: 0 0 auto;
+    width: 210px !important;
+    height: 44px;
+    margin: 0 !important;
+    padding: 0 10px !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 11px;
+    font-size: 12.5px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.crop-buttons1 #crop-next {
+    flex: 0 0 auto;
+    width: 210px !important;
+    height: 44px;
+    margin: 16px 0 0 !important;
+    padding: 0 10px !important;
+    background: linear-gradient(135deg, #22a06b, #147a4c);
+    color: #ffffff;
+    border-radius: 11px;
+    font-size: 12.5px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* ---------- فرم ویرایش کتاب (فروشنده) هم‌استایل فرم ثبت کتاب ---------- */
+.edit-book-card {
+    width: 100%;
+}
+
+.form-card .edit-book-form {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.edit-book-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.edit-book-form > .form-group {
+    margin-bottom: 18px;
+}
+
+.edit-book-form .btn-back {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+    margin-top: 18px;
+}
+
+.edit-book-form .btn-back button,
+.edit-book-form .btn-back a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 48px;
+    margin: 0;
+    padding: 0 16px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #22a06b 0%, #147a4c 100%);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 700;
+    line-height: 1;
+    text-decoration: none;
+    box-shadow: 0 10px 22px -10px rgba(20, 122, 76, 0.65);
+}
+
+.edit-book-form .btn-back button:hover,
+.edit-book-form .btn-back a:hover {
+    background: linear-gradient(135deg, #22a06b 0%, #147a4c 100%);
+    filter: brightness(1.06);
+    transform: translateY(-2px);
+}
+
+/* ---------- دکمه ذخیره اطلاعات حساب کاربری: وسط‌چین ---------- */
+.profile-submit-wrap {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center;
+    width: 100% !important;
+    margin: 16px 0 0 !important;
+    text-align: center;
+}
+
+.profile-page form .profile-submit-wrap .profile-submit,
+.profile-page form .profile-submit {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 280px !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 13px 24px !important;
+    box-sizing: border-box;
+}
+
+/* ---------- سبد خرید: تصویر کتاب کنار عنوان ---------- */
+.cart-book-main {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.cart-book-thumb {
+    width: 92px;
+    height: 122px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    border: 1px solid #e2ebe5;
+    background: #eef4f0;
+    box-shadow: 0 8px 18px -10px rgba(0, 0, 0, 0.3);
+}
+
+.cart-book-thumb img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.cart-book-no-image {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8fa69a;
+    font-size: 24px;
+}
+
+.cart-book-info {
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+.cart-book-info h3 {
+    margin-bottom: 8px;
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.cart-book-info p {
+    font-size: 15px;
+    line-height: 2.1;
+}
+
+/* ---------- سبد خرید: دکمه پاک کردن مثل دکمه پاک کردن فیلتر ---------- */
+.cart-container .clear,
+.cart-actions .clear {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 170px;
+    min-height: 46px;
+    height: 46px;
+    padding: 0 22px;
+    border: 1px solid #dfe7e3;
+    border-radius: 11px;
+    background: #edf2f0;
+    color: #2f4038;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: none;
+    box-sizing: border-box;
+    transition: all 0.25s ease;
+}
+
+.cart-container .clear:hover,
+.cart-actions .clear:hover {
+    background: #ffffff;
+    border-color: rgba(25, 135, 84, 0.35);
+    color: var(--brand-700, #147a4c);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -12px rgba(15, 60, 40, 0.3);
+}
+
+.cart-container .remove {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 118px;
+    min-height: 44px;
+    height: 44px;
+    padding: 0 22px;
+    border: none;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #f26363 0%, #e03131 100%);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 10px 20px -10px rgba(220, 38, 38, 0.55);
+    box-sizing: border-box;
+    transition: all 0.25s ease;
+}
+
+.cart-container .remove:hover {
+    background: linear-gradient(135deg, #f26363 0%, #e03131 100%);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 24px -10px rgba(220, 38, 38, 0.68);
+    filter: brightness(1.04);
+}
+
+/* ---------- صفحه مشاهده کتاب ---------- */
+.book-action-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    margin-top: 8px;
+}
+
+.add-to-cart-form {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+
+.book-details-info .add-to-cart-btn,
+.book-details-info > .book-action-area .add-to-cart-btn,
+.book-details-info > .back-button,
+.book-details-info > .book-action-area .back-button,
+.book-action-area .add-to-cart-btn,
+.book-action-area .back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 220px !important;
+    max-width: 100% !important;
+    height: 44px;
+    min-height: 44px;
+    margin: 0 !important;
+    padding: 0 18px !important;
+    border-radius: 12px;
+    font-size: 13.5px !important;
+    font-weight: 700;
+    line-height: 1;
+    box-sizing: border-box;
+}
+
+.book-details-info .back-button,
+.book-action-area .back-button {
+    border: 1.5px solid #d5e8dd;
+    background: #ffffff;
+    color: var(--brand-700, #147a4c);
+    box-shadow: none;
+}
+
+.book-unavailable-text {
+    display: block;
+    margin: 0 0 10px;
+    padding: 10px 16px;
+    border: 1px solid #fecaca;
+    border-radius: 12px;
+    background: #fff5f5;
+    color: #b91c1c;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.9;
+}
+
+/* ---------- پنل فروشنده: دکمه‌ها و وضعیت‌ها ---------- */
+.seller-books-table .seller-detail-button,
+.seller-books-table .seller-edit-button,
+.seller-books-table .seller-delete-button,
+.seller-books-table .seller-disabled-button,
+.seller-books-table .seller-toggle-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 36px;
+    min-height: 36px;
+    padding: 0 8px !important;
+    border-radius: 10px;
+    font-size: 12.5px;
+    font-weight: 700;
+    line-height: 1;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+.book-sale-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 108px;
+    height: 34px;
+    padding: 0 12px;
+    border-radius: 99px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.book-sale-status i {
+    font-size: 12px;
+}
+
+/* ---------- سبد فروش: فرم کد رهگیری و وضعیت، سمت چپ و روبه‌روی تصویر و عنوان کتاب ---------- */
+.seller-orders-page .order-book {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.seller-orders-page .order-book-info {
+    flex: 1 1 50%;
+    width: auto;
+    min-width: 0;
+}
+
+.seller-orders-page .order-book-management {
+    flex: 1 1 50%;
+    width: auto;
+    min-width: 0;
+    padding-top: 18px;
+    border-top: none;
+}
+
+.seller-orders-page .order-book-management .order-form {
+    width: 100%;
+    max-width: 340px;
+    margin: 0;
+}
+
+.seller-orders-page .seller-order-total {
+    text-align: right !important;
+}
+
+.seller-orders-page .seller-order-total strong {
+    display: inline-block;
+    margin-right: 6px;
+}
+
+/* گوشه‌های فیلد جستجو و انتخاب وضعیت در سبد فروش: هم‌اندازه دکمه جستجو */
+.seller-orders-page .order-filter-form input,
+.seller-orders-page .order-filter-form select,
+.seller-orders-page .order-filter-form button {
+    border-radius: 12px;
+}
+
+.seller-orders-page .order-filter-form .filter-reset,
+.seller-orders-page .order-filter-form > button[type="submit"] {
+    height: 46px;
+    min-height: 46px;
+}
+
+.seller-orders-page .order-filter-form .filter-reset {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 22px;
+    border: 1px solid #dfe9e3;
+    border-radius: 12px;
+    background: #eef4f0;
+    color: #42564b;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: none;
+    transition: all 0.25s var(--ease, ease);
+}
+
+.seller-orders-page .order-filter-form .filter-reset:hover {
+    background: #ffffff;
+    border-color: rgba(25, 135, 84, 0.35);
+    color: var(--brand-700, #147a4c);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -12px rgba(15, 60, 40, 0.3);
+}
+
+/* ---------- دکمه‌های جزئیات در پنل مدیریت هم‌اندازه ---------- */
+.admin-detail-actions {
+    align-items: stretch;
+}
+
+.admin-detail-actions > a,
+.admin-detail-actions > button,
+.admin-detail-actions .admin-action-btn,
+.admin-detail-actions .clear-filter-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 132px;
+    width: 132px;
+    height: 44px;
+    min-height: 44px;
+    margin: 0;
+    padding: 0 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+    box-sizing: border-box;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* ---------- دکمه مشاهده سایت در سایدبار مدیریت ---------- */
+.admin-sidebar .sidebar-site-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 46px;
+    margin-top: 16px;
+    padding: 0 12px;
+    border: 1px solid rgba(98, 214, 155, 0.35);
+    border-radius: 12px;
+    background: rgba(98, 214, 155, 0.12);
+    color: #a7f3d0;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-decoration: none;
+    box-sizing: border-box;
+    transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.admin-sidebar .sidebar-site-link:hover {
+    background: rgba(98, 214, 155, 0.22);
+    border-color: rgba(98, 214, 155, 0.6);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.admin-sidebar form .sidebar-logout {
+    width: 100%;
+    height: 46px;
+    margin-top: 10px;
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+/* ---------- جمع‌وجور کردن سایدبار مدیریت تا بدون اسکرول جا شود ---------- */
+.admin-wrapper .admin-sidebar {
+    padding: 20px 14px;
+}
+
+.admin-sidebar .admin-logo {
+    padding: 4px 0 16px;
+    font-size: 21px;
+}
+
+.admin-sidebar .sidebar-title {
+    margin-bottom: 10px;
+    padding: 0 10px;
+    font-size: 12.5px;
+}
+
+.admin-sidebar .sidebar-link {
+    gap: 10px;
+    margin-bottom: 6px;
+    padding: 9px 12px;
+    border-radius: 12px;
+    font-size: 13.5px;
+}
+
+.admin-wrapper .admin-sidebar .admin-logo-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+}
+
+.admin-wrapper .admin-sidebar .sidebar-link-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 11px;
+}
+
+.admin-wrapper .admin-sidebar .admin-logo-icon svg {
+    width: 21px;
+    height: 21px;
+}
+
+.admin-wrapper .admin-sidebar .sidebar-link-icon svg {
+    width: 18px;
+    height: 18px;
+}
+
+.admin-sidebar .sidebar-site-link {
+    margin-top: 12px;
+}
+
+.admin-sidebar .sidebar-logout {
+    gap: 10px;
+    padding: 9px 12px;
+    font-size: 13.5px;
+}
+
+.admin-wrapper .admin-sidebar .sidebar-logout .sidebar-link-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.admin-sidebar form .sidebar-logout {
+    margin-top: 6px;
+}
+
+/* ---------- آیکون‌های سایدبار پنل مدیریت (هم‌استایل آیکون‌های سایت) ---------- */
+.admin-sidebar .admin-logo-icon,
+.admin-sidebar .sidebar-link-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #9fe0bd;
+    transition: background 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+
+.admin-sidebar .admin-logo-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+    background: rgba(98, 214, 155, 0.18);
+    color: #b9f0d3;
+}
+
+.admin-sidebar .admin-logo-icon svg,
+.admin-sidebar .sidebar-link-icon svg {
+    width: 19px;
+    height: 19px;
+    display: block;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.admin-sidebar .admin-logo-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.admin-sidebar .sidebar-link:hover .sidebar-link-icon {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+.admin-sidebar .sidebar-link.active .sidebar-link-icon {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+.admin-sidebar .sidebar-logout {
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 10px 12px;
+}
+
+.admin-sidebar .sidebar-logout .sidebar-link-icon {
+    width: 34px;
+    height: 34px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #cfe9dc;
+}
+
+.admin-sidebar .sidebar-logout:hover .sidebar-link-icon {
+    background: rgba(239, 68, 68, 0.28);
+    color: #ffffff;
+}
+
+.admin-sidebar .sidebar-site-link {
+    margin-top: 18px;
+}
+
+.admin-sidebar .sidebar-site-link:hover .sidebar-link-icon {
+    background: rgba(98, 214, 155, 0.24);
+    color: #ffffff;
+}
+
+.admin-sidebar form .sidebar-logout {
+    margin-top: 8px;
+}
+
+/* ---------- فرم افزودن / ویرایش دسته‌بندی: عرض کم‌تر و جمع‌وجورتر ---------- */
+.admin-form-page .admin-form-card.category-form-card {
+    width: 100%;
+    max-width: 700px;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+@media (max-width: 768px) {
+    .admin-form-page .admin-form-card.category-form-card {
+        max-width: 100%;
+    }
+}
+
+/* ---------- حذف دایره دور تیک از پاپ‌آپ‌های موفقیت (سایت و پنل مدیریت) ---------- */
+.toast-success .toast-icon,
+.success-toast .toast-icon {
+    width: auto !important;
+    height: auto !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    font-size: 15px !important;
+}
+
+/* ---------- نوار مسیر داخل پنل مدیریت ---------- */
+.admin-breadcrumb {
+    flex-shrink: 0;
+    background: #f4f8f5;
+    border-bottom: 1px solid #e4eee8;
+}
+
+.admin-breadcrumb .breadcrumb-inner {
+    width: 100%;
+    max-width: none;
+    padding: 11px 32px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .admin-breadcrumb .breadcrumb-inner {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+}
+
+/* ---------- نوار مسیر (Breadcrumb) ---------- */
+.site-breadcrumb {
+    width: 100%;
+    background: #f4f8f5;
+    border-bottom: 1px solid #e4eee8;
+}
+
+.breadcrumb-nav {
+    width: 100%;
+}
+
+.breadcrumb-inner {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: min(1400px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 11px 0;
+    color: var(--muted, #61766a);
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+.breadcrumb-inner a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--brand-700, #147a4c);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.breadcrumb-inner a:hover {
+    color: #0f5132;
+}
+
+.breadcrumb-inner .breadcrumb-sep {
+    color: #a6b8ae;
+}
+
+.breadcrumb-inner .breadcrumb-current {
+    color: var(--ink-2, #2c4437);
+    font-weight: 700;
+}
+
+/* ---------- گرید کتاب‌های فروشگاه: ۵ ستون (۳ ردیف = ۱۵ کتاب در هر صفحه) ---------- */
+@media (min-width: 1200px) {
+    .all-books-container .all-books-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+}
+
+/* ---------- صفحه‌بندی فارسی ---------- */
+.custom-pagination {
+    direction: rtl;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 32px 0 10px;
+}
+
+.custom-pagination .pagination-btn {
+    min-width: 42px;
+    height: 42px;
+    padding: 0 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e2ebe5;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #147a4c;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 6px 14px -10px rgba(15, 81, 50, 0.35);
+    transition: all 0.22s ease;
+}
+
+.custom-pagination .pagination-btn:hover {
+    background: #198754;
+    border-color: #198754;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.custom-pagination .pagination-btn.active {
+    background: linear-gradient(135deg, #22a06b, #147a4c);
+    border-color: transparent;
+    color: #ffffff;
+    box-shadow: 0 10px 20px -10px rgba(20, 122, 76, 0.65);
+}
+
+.custom-pagination .pagination-btn.disabled {
+    pointer-events: none;
+    opacity: 0.4;
+    box-shadow: none;
+}
+
+.custom-pagination .pagination-dots {
+    color: #7b9085;
+    font-weight: 700;
+    padding: 0 2px;
+}
+
+.admin-pagination .custom-pagination,
+.seller-pagination .custom-pagination,
+.books-pagination .custom-pagination {
+    margin: 28px 0 8px;
+    gap: 8px;
+}
+
+.books-pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 26px;
+}
+
+.admin-pagination .custom-pagination .pagination-btn {
+    min-width: 42px;
+    height: 42px;
+    padding: 0 14px;
+    border: 1px solid #e2ebe5;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #147a4c;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 6px 14px -10px rgba(15, 81, 50, 0.35);
+    transition: all 0.22s ease;
+}
+
+.admin-pagination .custom-pagination .pagination-btn:hover {
+    background: #198754;
+    border-color: #198754;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.admin-pagination .custom-pagination .pagination-btn.active {
+    background: linear-gradient(135deg, #22a06b, #147a4c);
+    border-color: transparent;
+    color: #ffffff;
+    box-shadow: 0 10px 20px -10px rgba(20, 122, 76, 0.65);
+}
+
+.admin-pagination .custom-pagination .pagination-btn.disabled {
+    background: #ffffff;
+    border-color: #e2ebe5;
+    color: #147a4c;
+    opacity: 0.45;
+    box-shadow: none;
+}
+
+.admin-pagination .custom-pagination .pagination-dots {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 22px;
+    height: 42px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #7b9085;
+    font-weight: 700;
+}
+
+/* ---------- فوتر: آیکون بله و ایتا ---------- */
+.footer-socials a svg {
+    width: 19px;
+    height: 19px;
+    display: block;
+    fill: currentColor;
+}
+
+/* ---------- حذف ضربدر پاپ‌آپ‌ها (در صورت وجود) ---------- */
+.custom-popup .popup-close,
+.custom-popup .close-btn,
+.logout-modal__close {
+    display: none !important;
+}
+
+/* ---------- منوی کاربر در هدر ---------- */
+.header-user-menu {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.header-user-trigger {
+    cursor: pointer;
+    padding: 0 10px 0 12px;
+    gap: 8px;
+}
+
+.header-user-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #22a06b, #147a4c);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1;
+    box-shadow: 0 6px 12px -6px rgba(20, 122, 76, 0.65);
+}
+
+.header-user-name {
+    display: inline-block;
+    max-width: 110px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 12.5px;
+    font-weight: 700;
+}
+
+.header-user-caret {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform 0.25s ease;
+}
+
+.header-user-trigger:hover .header-user-caret {
+    transform: none;
+}
+
+.header-user-menu.open .header-user-trigger {
+    background: var(--brand-50, #eef9f3);
+    border-color: rgba(25, 135, 84, 0.4);
+    color: var(--brand-700, #147a4c);
+}
+
+.header-user-menu.open .header-user-caret {
+    transform: rotate(180deg);
+}
+
+.header-user-dropdown {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 0;
+    z-index: 1300;
+    width: 252px;
+    padding: 10px;
+    border: 1px solid #e2ebe5;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 24px 48px -18px rgba(13, 60, 38, 0.35), 0 2px 8px rgba(13, 60, 38, 0.06);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px) scale(0.98);
+    transform-origin: top left;
+    transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s;
+}
+
+.header-user-menu.open .header-user-dropdown {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+}
+
+.header-user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 8px 12px;
+    margin-bottom: 6px;
+    border-bottom: 1px dashed #e2ebe5;
+}
+
+.header-user-info-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #22a06b, #147a4c);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.header-user-info-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 2px;
+}
+
+.header-user-info-text strong {
+    color: var(--ink, #143223);
+    font-size: 13px;
+    font-weight: 800;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.header-user-info-text small {
+    color: var(--muted, #61766a);
+    font-size: 11px;
+    direction: ltr;
+    text-align: right;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.header-user-links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.header-user-links a,
+.header-user-logout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 14px;
+    background: transparent;
+    color: var(--ink-2, #2c4437);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: right;
+    text-decoration: none;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.header-user-link-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #edf5f0;
+    color: #1f7a4d;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.header-user-link-icon svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.header-user-links a:hover {
+    background: #e9f6ef;
+    color: var(--brand-700, #147a4c);
+}
+
+.header-user-links a:hover .header-user-link-icon {
+    background: linear-gradient(135deg, #22a06b, #147a4c);
+    color: #ffffff;
+    transform: scale(1.04);
+}
+
+.header-user-links .header-user-logout {
+    color: #dc2626;
+}
+
+.header-user-links .header-user-logout .header-user-link-icon {
+    background: #fdecec;
+    color: #dc2626;
+}
+
+.header-user-links .header-user-logout:hover {
+    background: #fff1f1;
+    color: #b91c1c;
+}
+
+.header-user-links .header-user-logout:hover .header-user-link-icon {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+.header-user-links form {
+    margin: 0;
+}
+
+/* ---------- بخش فروش کتاب در صفحه اصلی ---------- */
+.sell-cta-section {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.sell-cta {
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: center;
+    gap: clamp(22px, 3.5vw, 54px);
+    padding: clamp(26px, 4vw, 54px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 28px;
+    background:
+        radial-gradient(900px 320px at 88% -10%, rgba(98, 214, 155, 0.2), transparent 60%),
+        linear-gradient(180deg, #113d2c 0%, #0b2a1f 100%);
+    box-shadow: 0 28px 60px -28px rgba(4, 20, 13, 0.75);
+    color: #ffffff;
+}
+
+.sell-cta-glow {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    filter: blur(2px);
+}
+
+.sell-cta-glow-one {
+    top: -90px;
+    left: -70px;
+    width: 230px;
+    height: 230px;
+    background: radial-gradient(circle, rgba(98, 214, 155, 0.12), transparent 70%);
+}
+
+.sell-cta-glow-two {
+    bottom: -110px;
+    right: -60px;
+    width: 280px;
+    height: 280px;
+    background: radial-gradient(circle, rgba(98, 214, 155, 0.18), transparent 70%);
+}
+
+.sell-cta-content,
+.sell-cta-steps {
+    position: relative;
+    z-index: 1;
+}
+
+.sell-cta-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    color: #9fe6c1;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.sell-cta-eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 3px;
+    border-radius: 99px;
+    background: #62d69b;
+}
+
+.sell-cta-content h2 {
+    margin: 0 0 16px;
+    color: #ffffff;
+    font-size: clamp(24px, 3vw, 40px);
+    font-weight: 900;
+    line-height: 1.65;
+    letter-spacing: -0.2px;
+}
+
+.sell-cta-content h2 span {
+    color: #62d69b;
+    white-space: nowrap;
+}
+
+.sell-cta-content p {
+    margin: 0 0 26px;
+    max-width: 520px;
+    color: rgba(255, 255, 255, 0.76);
+    font-size: clamp(13px, 1.05vw, 15px);
+    line-height: 2.1;
+}
+
+.sell-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.sell-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 48px;
+    min-width: 170px;
+    padding: 0 26px;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, border-color 0.25s ease, filter 0.25s ease;
+}
+
+.sell-cta-btn-primary {
+    border: none;
+    background: linear-gradient(135deg, #22a06b 0%, #147a4c 100%);
+    color: #ffffff;
+    box-shadow: 0 10px 22px -10px rgba(20, 122, 76, 0.65);
+}
+
+.sell-cta-btn-primary:hover {
+    background: linear-gradient(135deg, #22a06b 0%, #147a4c 100%);
+    filter: brightness(1.06);
+    transform: translateY(-2px);
+    box-shadow: 0 14px 26px -12px rgba(20, 122, 76, 0.75);
+    color: #ffffff;
+}
+
+.sell-cta-btn-outline {
+    border: 1.5px solid #d5e8dd;
+    background: #ffffff;
+    color: var(--brand-700, #147a4c);
+    box-shadow: 0 10px 22px -14px rgba(0, 0, 0, 0.45);
+}
+
+.sell-cta-btn-outline:hover {
+    background: #f1faf5;
+    border-color: #b7dcc9;
+    color: #0f5132;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 26px -14px rgba(0, 0, 0, 0.5);
+}
+
+.sell-cta-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sell-cta-step {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.055);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+}
+
+.sell-cta-step:hover {
+    background: rgba(255, 255, 255, 0.09);
+    border-color: rgba(98, 214, 155, 0.45);
+    transform: translateX(-4px);
+}
+
+.sell-cta-step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #22a06b, #147a4c);
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 900;
+    line-height: 1;
+    box-shadow: 0 10px 20px -10px rgba(20, 122, 76, 0.7);
+}
+
+.sell-cta-step-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.sell-cta-step-text strong {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.8;
+}
+
+.sell-cta-step-text small {
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* ---------- جزئیات سفارش ادمین: نشانی خریدار به صورت خطی و کد پستی زیرش ---------- */
+.admin-detail-description {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 4px 10px;
+}
+
+.admin-detail-description > .admin-detail-label {
+    flex-shrink: 0;
+    color: #42564b;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 2.1;
+    white-space: nowrap;
+}
+
+.admin-address-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+.admin-detail-description .admin-detail-text {
+    margin: 0;
+    white-space: normal;
+}
+
+.admin-detail-description .admin-detail-postal {
+    flex: 0 0 100%;
+    margin: 0;
+    color: #6b7f73;
+    font-size: 12.5px;
+    text-align: right;
+}
+
+/* ---------- صفحه جزئیات سفارش: کوتاه کردن عنوان/نویسنده با «...» و ثابت ماندن ستون قیمت‌ها ---------- */
+.order-details .order-book {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 16px;
+}
+
+.order-details .order-book .order-book-image,
+.order-details .order-book .book-no-image {
+    flex-shrink: 0;
+}
+
+.order-details .order-book .order-book-meta {
+    flex: 1 1 160px;
+    min-width: 0;
+    max-width: 300px;
+}
+
+.order-details .order-book .order-book-meta h4 {
+    margin: 0 0 4px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.order-details .order-book .order-book-meta p {
+    margin: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    color: var(--muted, #61766a);
+    font-size: 13px;
+}
+
+.order-details .order-book .item-status,
+.order-details .order-book .tracking-info,
+.order-details .order-book .order-book-price {
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+.order-details .order-book .item-status p,
+.order-details .order-book .tracking-info p,
+.order-details .order-book .order-book-price p {
+    margin: 2px 0;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.order-details .order-book .order-book-image,
+.order-details .order-book .book-no-image,
+.order-details .order-book .order-book-meta {
+    order: 1;
+}
+
+.order-details .order-book .item-status {
+    order: 2;
+}
+
+.order-details .order-book .order-book-price {
+    order: 3;
+}
+
+.order-details .order-book .tracking-info {
+    order: 4;
+    flex: 0 0 100%;
+    width: 100%;
+    white-space: normal;
+    text-align: right;
+}
+
+.order-details .order-book .tracking-info p {
+    white-space: normal;
+}
+
+.order-details .order-book .tracking-info span {
+    display: inline;
+    max-width: none;
+    overflow: visible;
+    white-space: normal;
+    text-overflow: clip;
+    word-break: break-word;
+    vertical-align: baseline;
+}
+
+@media (max-width: 768px) {
+    .order-details .order-book {
+        flex-wrap: wrap;
+        gap: 10px 12px;
+    }
+
+    .order-details .order-book .order-book-meta {
+        flex: 1 1 calc(100% - 100px);
+        max-width: none;
+    }
+}
+
+/* ---------- صفحه جزئیات سفارش: کادر هزینه پست به تفکیک فروشنده و جمع نهایی ---------- */
+.order-details .order-shipping-costs-card {
+    margin: 14px 0 0;
+    padding: 16px 20px;
+    border: 1px solid #edf3ef;
+    border-radius: 16px;
+    background: #f7faf8;
+}
+
+.order-details h2.order-shipping-costs-heading {
+    margin: 26px 0 14px;
+}
+
+.order-details .order-shipping-cost-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px dashed #e3ede7;
+    color: #2f4a3c;
+    font-size: 13.5px;
+    line-height: 1.9;
+}
+
+.order-details .order-shipping-cost-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.order-details .order-shipping-cost-row small {
+    color: #61766a;
+    font-size: 12px;
+}
+
+.order-details .order-shipping-cost-row strong {
+    color: #146c43;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.order-details .order-shipping-cost-row.is-total {
+    border-bottom: none;
+    padding-bottom: 0;
+    font-weight: 800;
+}
+
+.order-details .order-shipping-cost-row.is-total strong {
+    color: #b45309;
+}
+
+.order-details .order-total-breakdown {
+    width: 100%;
+    margin: 18px auto 0;
+    padding: 18px 22px;
+    border: 1px solid #edf3ef;
+    border-radius: 16px;
+    background: #f7faf8;
+    box-sizing: border-box;
+}
+
+.order-details .order-total-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 4px;
+    border-bottom: 1px dashed #e3ede7;
+    color: #2f4a3c;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.order-details .order-total-row:last-of-type {
+    border-bottom: none;
+}
+
+.order-details .order-total-breakdown .order-final-total {
+    margin: 12px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid #dbe7e0;
+}
+
+.seller-orders-page .seller-order-total .seller-total-line + .seller-total-line {
+    margin-top: 6px;
+    padding-top: 8px;
+    border-top: 1px dashed #c8e3d6;
+}
+
+.seller-orders-page .seller-order-total .seller-shipping-line strong {
+    color: var(--brand-700, #146c43);
+}
+
+/* ---------- صفحه جزئیات سفارش: کادر قرمز بازگشت وجه برای سفارش پرداخت‌شده و لغو‌شده ---------- */
+.order-details .payment-refund1 {
+    max-width: 480px;
+    margin: 18px auto;
+    padding: 14px;
+    border: 1px solid #fecaca;
+    border-radius: 14px;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 13.5px;
+    font-weight: 700;
+    line-height: 1.9;
+    text-align: center;
+}
+
+/* ---------- صفحه جزئیات سفارش: کادر اطلاعات تحویل گیرنده ---------- */
+.order-details .order-shipping-card {
+    margin: 18px 0 0;
+    padding: 20px 22px;
+    border: 1px solid #edf3ef;
+    border-radius: 16px;
+    background: #f7faf8;
+}
+
+.order-details h2.order-shipping-title {
+    margin: 26px 0 14px;
+}
+
+.order-details .order-info + h2 {
+    margin-top: 24px;
+}
+
+.order-details .order-shipping-form {
+    margin: 0;
+}
+
+.order-details .order-shipping-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 16px;
+}
+
+.order-details .order-shipping-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.order-details .order-shipping-field-full {
+    grid-column: 1 / -1;
+}
+
+.order-details .order-shipping-field label {
+    color: #2f4a3c;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: right;
+}
+
+.order-details .order-shipping-locked-note {
+    margin: 16px 0 0;
+    padding-top: 12px;
+    border-top: 1px dashed #e3ede7;
+    color: #b45309;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.9;
+    text-align: center;
+}
+
+.order-details .order-shipping-view .order-shipping-field span {
+    padding: 10px 12px;
+    border: 1px solid #e3ede7;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #1f2d27;
+    font-size: 13.5px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.order-details .order-shipping-field input,
+.order-details .order-shipping-field select,
+.order-details .order-shipping-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #dbe7e0;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: #1f2d27;
+    font-family: inherit;
+    font-size: 13.5px;
+    line-height: 1.8;
+    box-shadow: none;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.order-details .order-shipping-field textarea {
+    resize: vertical;
+    min-height: 86px;
+}
+
+.order-details .order-shipping-field input:focus,
+.order-details .order-shipping-field select:focus,
+.order-details .order-shipping-field textarea:focus {
+    border-color: #198754;
+}
+
+.order-details .order-shipping-field input.is-invalid,
+.order-details .order-shipping-field select.is-invalid,
+.order-details .order-shipping-field textarea.is-invalid,
+.order-details .order-shipping-field input.is-invalid:focus,
+.order-details .order-shipping-field select.is-invalid:focus,
+.order-details .order-shipping-field textarea.is-invalid:focus {
+    background-color: #fff6f6 !important;
+    border: 1.5px solid #e11d48 !important;
+    box-shadow: none !important;
+    outline: none;
+}
+
+.order-details .order-shipping-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    min-width: 0;
+    margin: 16px auto 0;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #198754;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.order-details .order-shipping-submit:hover {
+    background: #146c43;
+}
+
+@media (max-width: 640px) {
+    .order-details .order-shipping-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ---------- صفحه جزئیات سفارش: وضعیت‌های عادی بدون رنگ و بدون پس‌زمینه ---------- */
+.order-details .item-status .status-pending,
+.order-details .item-status .status-processing,
+.order-details .item-status .status-shipped {
+    padding: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: inherit !important;
+    font-weight: inherit;
+}
+
+/* ---------- صفحه جزئیات سفارش: وضعیت سفارش لغو شده فقط متن قرمز بدون پس‌زمینه ---------- */
+.order-details .item-status .status-cancelled {
+    padding: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: #b91c1c !important;
+    font-weight: 700;
+}
+
+/* ---------- صفحه جزئیات سفارش: وضعیت پرداخت لغو شده بدون کادر و فقط متن قرمز ---------- */
+.order-details .order-info .payment-error {
+    display: inline !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    color: #b91c1c !important;
+    font-weight: 700;
+    white-space: normal;
+}
+
+/* ---------- صفحه جزئیات سفارش: دکمه لغو زیر دکمه پرداخت ---------- */
+.order-payment-section .cancel-order-form {
+    display: flex;
+    justify-content: center;
+    margin: 12px 0 0;
+}
+
+.order-payment-section .cancel-order-form .btn-cancel-order {
+    margin: 0 auto;
+}
+
+/* ---------- صفحه‌های کوچک ---------- */
+@media (max-width: 768px) {
+    .main-slider {
+        height: clamp(200px, 52vw, 260px) !important;
+        min-height: 200px;
+        max-height: 260px !important;
+        border-radius: 18px;
+    }
+
+    .main-slider .slide {
+        background-size: cover !important;
+    }
+
+    .main-slider .slide-content,
+    .main-slider .slide-one .slide-content,
+    .main-slider .slide-three .slide-content,
+    .main-slider .slide-two .slide-content {
+        width: 72% !important;
+        max-width: none !important;
+        left: auto !important;
+        right: 4% !important;
+        padding: 12px 16px;
+        gap: 4px;
+    }
+
+    .main-slider .slide-two .slide-content {
+        left: 4% !important;
+        right: auto !important;
+    }
+
+    .main-slider .slide-content h2 {
+        font-size: 17px;
+    }
+
+    .main-slider .slide-content p {
+        font-size: 11.5px;
+    }
+
+    .btn-back4,
+    .edit-book-form .btn-back {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-submit {
+        width: 100% !important;
+        min-width: 0;
+    }
+
+    .crop-buttons1 button,
+    .crop-buttons1 #crop-next {
+        width: 100% !important;
+    }
+
+    .header-user-name {
+        display: none;
+    }
+
+    .header-user-trigger {
+        padding: 0 8px;
+        gap: 5px;
+    }
+
+    .header-user-dropdown {
+        width: 230px;
+    }
+
+    form.book-filter-form:not(.category-filter-form) .filter-top-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    form.book-filter-form:not(.category-filter-form) .filter-top-row .filter-search {
+        grid-column: 1 / -1;
+    }
+
+    .category-filter-form .filter-bottom-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .category-filter-actions {
+        grid-column: 1 / -1;
+    }
+
+    .cart-book-main {
+        gap: 14px;
+    }
+
+    .cart-book-thumb {
+        width: 72px;
+        height: 96px;
+        border-radius: 11px;
+    }
+
+    .cart-book-info h3 {
+        font-size: 16.5px;
+    }
+
+    .cart-book-info p {
+        font-size: 13.5px;
+    }
+
+    .seller-orders-page .order-book {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .seller-orders-page .order-book-info,
+    .seller-orders-page .order-book-management {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    .seller-orders-page .order-book-management {
+        padding-top: 12px;
+        border-top: 1px dashed #d9e6df;
+    }
+
+    .seller-orders-page .order-book-management .order-form {
+        max-width: none;
+    }
+
+    .sell-cta {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 24px 18px;
+        border-radius: 22px;
+    }
+
+    .sell-cta-content h2 {
+        font-size: 22px;
+    }
+
+    .sell-cta-actions {
+        gap: 10px;
+    }
+
+    .sell-cta-btn {
+        flex: 1 1 auto;
+        height: 46px;
+        padding: 0 18px;
+        font-size: 13px;
+    }
+
+    .sell-cta-step {
+        padding: 12px 12px;
+        gap: 11px;
+    }
+
+    .sell-cta-step-number {
+        width: 38px;
+        height: 38px;
+        font-size: 15px;
+    }
+
+    .trust-strip {
+        margin-top: 26px;
+    }
+
+    .trust-strip-inner {
+        grid-template-columns: 1fr;
+        padding: 10px 12px;
+    }
+
+    .trust-item {
+        padding: 9px 6px;
+    }
+
+    .trust-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 16px;
+    }
+
+    .trust-text strong {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 992px) {
+    .sell-cta {
+        grid-template-columns: 1fr;
+    }
+
+    .trust-strip-inner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+        padding: 12px;
+    }
+
+    .trust-item {
+        justify-content: flex-start;
+    }
+
+    .trust-item:not(:last-child)::after {
+        display: none;
+    }
+
+    .admin-detail-actions > a,
+    .admin-detail-actions > button,
+    .admin-detail-actions .admin-action-btn,
+    .admin-detail-actions .clear-filter-btn {
+        min-width: 110px;
+        width: 110px;
+        height: 42px;
+        font-size: 12px;
+    }
+}
